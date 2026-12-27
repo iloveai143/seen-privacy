@@ -20,7 +20,19 @@
       font-weight: 100 900;
       font-display: swap;
     }
-    :root { color-scheme: dark; background: #343436; color: #fff; scrollbar-width: none; }
+    :root {
+      color-scheme: dark;
+      color: #fff;
+      background: #202020;
+      scrollbar-width: none;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(180deg, #202020 0%, #414141 25%, #686868 50%, #414141 75%, #202020 100%);
+    }
     body {
       max-width: 36rem;
       margin: auto;
